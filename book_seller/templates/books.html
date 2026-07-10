@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Books</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Available Books</h2>
+
+<table>
+
+<tr>
+<th>Book</th>
+<th>Department</th>
+<th>Price</th>
+<th>Seller</th>
+</tr>
+
+{% for book in books %}
+
+<tr>
+
+<td>{{book[1]}}</td>
+<td>{{book[2]}}</td>
+<td>{{book[3]}}</td>
+<td>{{book[4]}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+</html>

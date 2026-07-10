@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Buy Book</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="box">
+
+    <h1>📚 Buy Book</h1>
+
+    <form action="/buy" method="POST">
+
+        <input type="text" name="buyer" placeholder="Your Name" required>
+
+        <input type="text" name="book" placeholder="Book Name" required>
+
+        <input type="text" name="department" placeholder="Department" required>
+
+        <input type="number" name="price" placeholder="Price" readonly>
+
+        <button type="submit">Buy Now</button>
+
+    </form>
+
+    <br>
+
+    <a href="/books">
+        <button type="button">⬅ Back</button>
+    </a>
+
+</div>
+
+</body>
+</html>
